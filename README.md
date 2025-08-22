@@ -1,2 +1,9 @@
 # C2-250
 CS 250 Module Eight
+Portfolio Journal Reflection
+How do I interpret user needs and implement them into a program? How does creating “user stories” help with this?
+Interpreting user needs begins with actively listening to stakeholders and identifying the problems they are trying to solve. Instead of focusing only on technical requirements, I translate their goals into clear, actionable program features. Writing user stories helps me stay focused on the perspective of the end user. Each story expresses what the user wants, why they want it, and the value it provides, which ensures that my development work is aligned with real needs rather than assumptions.
+How do I approach developing programs? What Agile processes do I hope to incorporate into my future development work?
+I approach developing programs iteratively, breaking down large tasks into smaller, manageable parts that can be developed and tested incrementally. Agile processes such as sprint planning, daily stand-ups, sprint reviews, and retrospectives provide structure while keeping flexibility. I especially value the retrospective process, as it creates space for continuous improvement both in technical practices and team collaboration. Going forward, I plan to incorporate backlog refinement and frequent testing cycles into my workflow to maintain quality and adaptability.
+What does it mean to be a good team member in software development?
+Being a good team member means more than just writing quality code. It requires collaboration, accountability, and clear communication. A good teammate supports others, shares knowledge, and contributes to a positive team culture. It also means being open to feedback and willing to adjust when needed. In Agile development, the team succeeds or fails together, so being dependable and respectful is just as important as technical skill.
