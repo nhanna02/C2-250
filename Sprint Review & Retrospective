@@ -1,0 +1,54 @@
+Sprint Review & Retrospective
+Scrum-Agile Transition Project
+Sprint Review and Retrospective
+As the Scrum Master for SNHU Travel development pilot, this Sprint Review and
+Retrospective demonstrates how the Scrum-Agile methodology benefited the project, identifies
+lessons learned, and provides recommendations for ChadaTech's overall Agile implementation.
+Establishing Roles
+In our Scrum-Agile team, each role contributed in a way essential for project success.
+The Product Owner grouped and prioritized user stories such as travel preference onboarding and
+search booking functionality to align with SNHU Travel's client needs. The Development Team,
+whose members were cross-functional, delivered working increments on a sprint-by-sprint basis.
+The first of these sprints delivered a functional search interface, and the next sprint added
+booking information. My role as Scrum Master was to facilitate sprint planning, daily stand-up,
+and the retrospective, which kept the team on track, removed impediments, and imposed process
+discipline.
+Closing User Stories
+The Scrum iterative process allowed user stories to be developed, tested, and released in
+each sprint. For instance, the "Preferred Destination Search" story was completed in sprint two,
+shown to stakeholders, and comments were incorporated into backlog refinement immediately.
+This generated visible progress and stakeholder satisfaction from tangible early deliverables.
+Managing Interruptions
+Midway through the pilot, SNHU Travel requested making mobile responsiveness a part
+of each feature, a significant change in scope. This was accommodated by our Agile process by
+taking it as a new user story, taking it through with the Product Owner, and incorporating it into
+the next sprint's priorities. Far from derailing the progress, the team comfortably changed gears
+without compromising on the delivery of critical features. This responsive twist would have been
+enormously more laborious in a linear Waterfall process.
+Communication
+Communication was the key to the success of the team while working under
+Scrum-Agile. Daily activities such as stand-ups, sprint reviews, and retrospectives were common
+platforms for team members to coordinate their progress, identify impediments, and plan the next
+steps. The structured cadence created transparency and accountability so that nothing could go
+unnoticed. In addition, asynchronous collaboration methods such as shared boards and
+messaging channels facilitated support for cooperation outside of scheduled meetings,
+maintaining the team connected and responsive. The team was able to maintain clarity, be
+responsive to change, and have trust, which are all prerequisites for success under Agile, through
+a mixture of regular face-to-face interaction and electronic coordination.
+Organizational Tools and Scrum Events
+We utilized Jira to maintain our Product Backlog and Sprint Backlog, track story
+progress, and graph workflow within sprints. Sprint Planning established sprint commitments,
+Daily Stand-ups facilitated coordination, Sprint Reviews provided stakeholder feedback, and
+Retrospectives revealed process optimizations. These activities and tools together facilitated
+effective execution of sprints and continuous improvement.
+Evaluating the Agile Process
+Strengths of Scrum-Agile in this project included timely feedback from stakeholders,
+engagement in incremental delivery, and responsiveness to change. Weaknesses were learning
+the curve for the novice Agile rituals team and overhead of frequent meetings. However, with
+changing dynamic requirements and need for stakeholder engagement, Scrum-Agile was a more
+suitable option for SNHU Travel than a formal engagement with Waterfall. The iterative model
+allowed us to consistently deliver working functionality and be able to pivot on feedback.
+Conclusion
+In summary, the Scrum-Agile pilot at SNHU Travel demonstrated the feasibility of this
+approach in allowing rapid, responsive, and customer-focused development, and it sets a good
+example for ChadaTech's enterprise-wide Agile transformation.
